@@ -1,10 +1,16 @@
 # atlas-035-vst
 
-Text-to-audio sound generator plugin via Gradio
+**Weather seed** · Generate wind resonances and pitched droplets.
+
+![Atlas 035 Weather seed CLAP editor with Rain, Wind, Gust and Drops controls](docs/screenshot.png)
+
+[More in Wavetables and textures](https://github.com/offlineartisan/gedk-atlas#wavetables-and-textures) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [vroomai/vst](https://github.com/vroomai/vst) (Apache-2.0) as a real-time stereo CLAP plugin (Instrument / Synth) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Text-to-audio sound generator plugin via Gradio
 
 ## Download (Linux & macOS CLAP)
 
